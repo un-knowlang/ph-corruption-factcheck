@@ -1,6 +1,7 @@
 # ph-corruption-factcheck
 AI-assisted fact-check skill for Philippine corruption claims.
-pages and screenshots as the claim, not as evidence.
+
+Pages and screenshots as the claim, not as evidence.
 Trace the claim to its origin. Find where the number or accusation first came from. Many viral figures come from a real document taken out of context (for example, an audit "observation" described as "stolen money").
 Check each part separately. Amounts, dates, people, and outcome. Note where sources disagree.
 Give a verdict using the scale below, then explain it.
